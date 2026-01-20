@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora IMC</title>
+</head>
+<link rel="stylesheet" href="style.css">
+
+<body>
+    <div class="main">
+        <div class="titulo">
+            <h1>Calculadora de IMC</h1>
+            <p>Insira seu peso e sua altura para o cálculo do IMC!</p>
+        </div>
+        <form id = "imcformulario">
+            <div class="sectionpeso">
+                <p><label for="peso" class="textolabels"> Peso (Kg) </label></p>
+                <p></p><input type="number" id = "peso" name="peso" step="0.01" placeholder="Peso(Kg)"></p>
+            </div>
+
+            <div>
+                <p><label for="altura" class="textolabels"> Altura (Kg) </label></p>
+                <p><input type="number" id = "altura" name="altura" step="0.01" placeholder="Altura(Kg)"></p>
+            </div>
+            <div>
+                <button>Calcular</button>
+            </div>
+            <p id="resultado"></p>
+
+        </form>
+    </div>
+    <footer>
+        <p>Designed by Diego Ferrari</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

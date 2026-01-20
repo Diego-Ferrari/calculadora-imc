@@ -1,0 +1,130 @@
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Fonte mais moderna */
+}
+
+/* Fundo com Gradiente (Mais vida!) */
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Gradiente Roxo/Azul */
+}
+
+/* Card Principal (Com profundidade) */
+.main {
+    background-color: #ffffff;
+    width: 90%;          /* Responsivo para celular */
+    max-width: 400px;
+    border-radius: 15px; /* Bordas mais suaves */
+    padding: 30px;
+    
+    /* A Mágica da Profundidade (Sombra suave e difusa) */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2); 
+    
+    /* Layout */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Cabeçalho */
+.titulo {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.titulo h1 {
+    color: #333;
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+/* Formulário */
+#imcformulario {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Labels e Inputs */
+.textolabels {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+/* Estilo dos campos de digitar */
+input[type="text"], 
+input[type="number"] { /* Garante que pega inputs mesmo se não tiver type number explicito */
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+/* Efeito quando clica no input */
+input:focus {
+    border-color: #764ba2;
+    background-color: #fff;
+    box-shadow: 0 0 0 3px rgba(118, 75, 162, 0.1);
+}
+
+/* Botão (Estilo moderno) */
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #764ba2;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-top: 10px;
+}
+
+/* Interação do Botão */
+button:hover {
+    background-color: #5a367e;
+    transform: translateY(-2px); /* Sobe um pouquinho */
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+button:active {
+    transform: translateY(0); /* Volta pro lugar ao clicar */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Área de Resultado */
+#resultado {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    background-color: #f0f0f5;
+    color: #333;
+    text-align: center;
+    font-size: 1.1rem;
+    line-height: 1.5;
+    min-height: 50px; /* Garante tamanho mesmo vazio */
+}
+
+/* Rodapé */
+footer {
+    margin-top: 20px;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.8rem;
+}
